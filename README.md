@@ -1,9 +1,22 @@
+Cloud Engineers:
+Jody and Futurist
+
+DevSecOps:
+Lavaris and Rod (Countdown)
+
+Dev Tooling:
+Invictus and Brimah
+
+Floaters:
+Cleveland
+
+
 GitActions CI/CD Pipeline for GCP Infrastructure  
 Automated Terraform deployment with simple SNYK security scan
 ****
 
 📌 Project Overview
-This project demonstrates how to **automate GCP infrastructure deployment** using **GitActions while running a simple SNYK scan** to trigger Terraform scripts. The pipeline is designed to **create GCP networking resources dynamically** with infrastructure as code.
+This project shows how to connect your GCP Project to Github actions and run terraform to run a simple SNYK security scan. Although the objective is to run a simple SNYK scan, GCP infrastructure can still be spun up automatically instead of using the GCP console or gcloud CLI. 
 
 ---
 
@@ -24,6 +37,5 @@ First Let's create our repo.
 
 Now we need to copy the url of our repo in the "Code" drop down. Then we can go into VScode and remote into the repo from our local device. The command we need to run in our VSCode terminal is "git remote add origin <your_repos_url>"
 <img width="1920" height="1047" alt="screencapture-github-lynellg-Armageddon-2025-08-29-18_50_21" src="https://github.com/user-attachments/assets/435c3bae-2a67-4fa9-a011-52cbcd6f7390" />
-
 
 
