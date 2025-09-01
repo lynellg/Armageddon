@@ -29,6 +29,24 @@ This project shows how to connect your GCP Project to Github actions and run ter
 
 ---
 
+Steps before starting Project
+
+Step 1:
+Branch protection rules
+Allow only pull requests to the main branch
+
+    - Go to your repo on Github
+    - Click on the Settings Link
+    - In the left sidebar, click Branches
+    - Under Branch protection rules, click "Add rule"
+    - In Branch name pattern type, check the following boxes:
+        - Require a pull request before merging
+        - Require approvals (optional, but recommended)
+        - Require status checks to pass (optional, if you have CI/CD)
+        - Include administrators (optional)
+        - Click Create at the bottom
+
+
 ****📂 Terraform Infrastructure Setup****
 
 First Let's create our repo.
